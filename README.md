@@ -31,7 +31,11 @@ IDL: `target/idl/vault_rush.json`, 11 instructions including `settle_run` and `c
 
 ## Features
 
-Relic collection gallery grouped by rarity with counts, best relic and total value. Run history with best run highlighted. Live activity feed. Pack odds on the pack stage. Leaderboard filters for All time, Today and Top 10, with your own rank highlighted. Trading chart with open, high, low and close plus live profit and loss. Sound toggle with a last 10 seconds timer warning. Share buttons that copy a relic or run summary.
+Relic collection gallery grouped by rarity with counts, best relic and total value, now with rarity filters, collection completion percent and a rarity progress line. Run history with best run highlighted. Live activity feed with All, Packs, Runs and Board filters. Pack odds on the pack stage. Leaderboard filters for All time, Today and Top 10, with your own rank highlighted, top 3 rank badges, a refresh control and a clean empty state. Trading chart with open, high, low and close plus live profit and loss, now with gridlines, a last price line, buy and sell markers, live session stats for trades, best trade and win rate, and a run progress bar. Sound toggle with a last 10 seconds timer warning. Share buttons that copy a relic or run summary. New in the max build, Nov 30 2026: a 3 2 1 countdown before each run, a run summary card with relic value plus trading profit, trades, best trade and win rate, a personal bests panel with best score, best profit, packs, best relic and daily streak, and a local daily goal that resets each day.
+
+## Max build, Nov 30 2026
+
+Post deadline polish to the same public links. No onchain change, no new program deploy, no token mint, no prize payout. Live wiring untouched: program, high priority VRF, Ephemeral Rollup run, settle, wallet, pack opening and leaderboard all preserved, verified by ID and constant checks plus a clean script parse.
 
 ## Rarity
 
